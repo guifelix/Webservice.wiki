@@ -1,7 +1,7 @@
 
 # Perguntas Frequentes
 
-* [O que é o Web Service?][1]
+* [O que é o Web Service?](O-que-é-o-Web-Service?)
 * [Qual é a lógica do web service?][2]
 * [O Ministério da Saúde fornece algum subsídio financeiro aos estados e municípios para o desenvolvimento do web service?][3]
 * [Como é feita solicitação de acesso ao web service?][4]
@@ -35,8 +35,7 @@
 * [Necessito realizar uma retificação e/ou exclusão de registros já enviados. Onde posso localizar os códigos de registro de um XML já processado?][32]
 
 
-## asdasdasdasdasd
-[1]: (##O-que-é-o-Web-Service?)
+## O que é o Web Service?
 
 O web service é uma solução utilizada na integração de sistemas e na comunicação entre aplicações. Com essa tecnologia é possível que dados de sistemas desenvolvidos em plataformas diferentes sejam compatíveis.
 
