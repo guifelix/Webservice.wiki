@@ -2,37 +2,37 @@
 # Perguntas Frequentes
 
 * [O que é o Web Service?](Perguntas-Frequentes#o-que-%C3%A9-o-web-service)
-* [Qual é a lógica do web service?][2]
-* [O Ministério da Saúde fornece algum subsídio financeiro aos estados e municípios para o desenvolvimento do web service?][3]
-* [Como é feita solicitação de acesso ao web service?][4]
-* [O Ministério da Saúde libera acesso ao web service para empresas privadas?][5]
-* [Quais os métodos disponíveis?][6]
-* [Como enviar os dados pelo web service de estado ou município com problemas de conectividade de internet?][7]
-* [Quais os prazos para envios, consultas, retificações e exclusões?][8]
-* [O que contempla o conjunto de dados pactuado e disposto na Portaria nº 957/GM/MS, de 10 de maio de 2016?][9]
-* [Caso perca o prazo para envio dos dados pelo web service, como posso reenviar retroativamente?][10]
-* [O que fazer caso o sistema informatizado da Secretaria Estadual ou Municipal de Saúde não possua todos os dados que são de envio obrigatório para a BNDASAF?][11]
-* [Como faço para consultar os dados enviados para a BNDASAF?][12]
-* [Como contratar uma empresa de TI para desenvolver o web service?][13]
-* [Como devem ser enviados os dados de posição de estoque para a BNDASAF?][14]
-* [Como posso saber se um XML enviado foi recebido pelo web service?][15]
-* [Como consultar as inconsistências de um XML (protocolo) enviado ao web service?][16]
-* [Qual o tempo máximo que o web service irá processar os arquivos enviados?][17]
-* [Enviei um dado incorreto para o web service, como devo proceder para adequá-lo?][18]
-* [Qual o tamanho máximo de arquivos que o web service irá aceitar?][19]
-* [Onde estão descritos os campos do web service?][20]
-* [O que fazer caso um município ou estado possua alguma apresentação de medicamento da RENAME que o Ministério da Saúde não possui um código de produto para o web service?][21]
-* [É possível excluir ou retificar somente um registro XML ou é necessário excluir todo o protocolo e enviá-lo novamente?][22]
-* [Qual o significado das mensagens de inconsistência do web service?][23]
-* [Como enviar as credenciais de login e senha para o web service?][24]
-* [Como são as credencias de acesso do web service?][25]
-* [O envio dos dados de quantitativo de medicamentos deve respeitar a menor unidade de fornecimento?][26]
-* [Em caso de envio de XML em que somente alguns registros apresentaram inconsistência, o web service irá gravar na base definitiva os registros que não apresentaram inconsistência ou irá rejeitar todos os registros do XML?][27]
-* [Trabalho em uma empresa de TI que desenvolveu o web service para vários municípios. Dessa forma, necessito ter uma credencial de acesso no SCPA para cada município que atendo?][28]
-* [O que fazer caso o prazo de 7 dias de correção das inconsistências tenha vencido e o estado ou município não realizou a adequação dos registros?][29]
-* [Onde estão disponibilizados os códigos de medicamentos, tipos de estabelecimento de saúde, entradas, saídas e programas de saúde do web service?][30]
-* [É possível identificar durante a consulta de processamento se os registros enviados possuem inconsistências ou não?][31]
-* [Necessito realizar uma retificação e/ou exclusão de registros já enviados. Onde posso localizar os códigos de registro de um XML já processado?][32]
+* [Qual é a lógica do web service?](Perguntas-Frequentes#qual-%C3%A9-a-l%C3%B3gica-do-web-service)
+* [O Ministério da Saúde fornece algum subsídio financeiro aos estados e municípios para o desenvolvimento do web service?](Perguntas-Frequentes#o-minist%C3%A9rio-da-sa%C3%BAde-fornece-algum-subs%C3%ADdio-financeiro-aos-estados-e-munic%C3%ADpios-para-o-desenvolvimento-do-web-service)
+* [Como é feita solicitação de acesso ao web service?](Perguntas-Frequentes#como-%C3%A9-feita-solicita%C3%A7%C3%A3o-de-acesso-ao-web-service)
+* [O Ministério da Saúde libera acesso ao web service para empresas privadas?](Perguntas-Frequentes#o-minist%C3%A9rio-da-sa%C3%BAde-libera-acesso-ao-web-service-para-empresas-privadas)
+* [Quais os métodos disponíveis?](Perguntas-Frequentes#quais-os-m%C3%A9todos-dispon%C3%ADveis)
+* [Como enviar os dados pelo web service de estado ou município com problemas de conectividade de internet?](Perguntas-Frequentes#como-enviar-os-dados-pelo-web-service-de-estado-ou-munic%C3%ADpio-com-problemas-de-conectividade-de-internet)
+* [Quais os prazos para envios, consultas, retificações e exclusões?](Perguntas-Frequentes#quais-os-prazos-para-envios-consultas-retifica%C3%A7%C3%B5es-e-exclus%C3%B5es)
+* [O que contempla o conjunto de dados pactuado e disposto na Portaria nº 957/GM/MS, de 10 de maio de 2016?](Perguntas-Frequentes#o-que-contempla-o-conjunto-de-dados-pactuado-e-disposto-na-portaria-n%C2%BA-957gmms-de-10-de-maio-de-2016)
+* [Caso perca o prazo para envio dos dados pelo web service, como posso reenviar retroativamente?](Perguntas-Frequentes#caso-perca-o-prazo-para-envio-dos-dados-pelo-web-service-como-posso-reenviar-retroativamente)
+* [O que fazer caso o sistema informatizado da Secretaria Estadual ou Municipal de Saúde não possua todos os dados que são de envio obrigatório para a BNDASAF?](Perguntas-Frequentes#o-que-fazer-caso-o-sistema-informatizado-da-secretaria-estadual-ou-municipal-de-sa%C3%BAde-n%C3%A3o-possua-todos-os-dados-que-s%C3%A3o-de-envio-obrigat%C3%B3rio-para-a-bndasaf)
+* [Como faço para consultar os dados enviados para a BNDASAF?](Perguntas-Frequentes#como-fa%C3%A7o-para-consultar-os-dados-enviados-para-a-bndasaf)
+* [Como contratar uma empresa de TI para desenvolver o web service?](Perguntas-Frequentes#como-contratar-uma-empresa-de-ti-para-desenvolver-o-web-service)
+* [Como devem ser enviados os dados de posição de estoque para a BNDASAF?](Perguntas-Frequentes#como-devem-ser-enviados-os-dados-de-posi%C3%A7%C3%A3o-de-estoque-para-a-bndasaf)
+* [Como posso saber se um XML enviado foi recebido pelo web service?](Perguntas-Frequentes#como-posso-saber-se-um-xml-enviado-foi-recebido-pelo-web-service)
+* [Como consultar as inconsistências de um XML (protocolo) enviado ao web service?](Perguntas-Frequentes#como-consultar-as-inconsist%C3%AAncias-de-um-xml-protocolo-enviado-ao-web-service)
+* [Qual o tempo máximo que o web service irá processar os arquivos enviados?](Perguntas-Frequentes#qual-o-tempo-m%C3%A1ximo-que-o-web-service-ir%C3%A1-processar-os-arquivos-enviados)
+* [Enviei um dado incorreto para o web service, como devo proceder para adequá-lo?](Perguntas-Frequentes#enviei-um-dado-incorreto-para-o-web-service-como-devo-proceder-para-adequ%C3%A1-lo)
+* [Qual o tamanho máximo de arquivos que o web service irá aceitar?](Perguntas-Frequentes#qual-o-tamanho-m%C3%A1ximo-de-arquivos-que-o-web-service-ir%C3%A1-aceitar)
+* [Onde estão descritos os campos do web service?](Perguntas-Frequentes#onde-est%C3%A3o-descritos-os-campos-do-web-service)
+* [O que fazer caso um município ou estado possua alguma apresentação de medicamento da RENAME que o Ministério da Saúde não possui um código de produto para o web service?](Perguntas-Frequentes#o-que-fazer-caso-um-munic%C3%ADpio-ou-estado-possua-alguma-apresenta%C3%A7%C3%A3o-de-medicamento-da-rename-que-o-minist%C3%A9rio-da-sa%C3%BAde-n%C3%A3o-possui-um-c%C3%B3digo-de-produto-para-o-web-service)
+* [É possível excluir ou retificar somente um registro XML ou é necessário excluir todo o protocolo e enviá-lo novamente?](Perguntas-Frequentes#%C3%89-poss%C3%ADvel-excluir-ou-retificar-somente-um-registro-xml-ou-%C3%A9-necess%C3%A1rio-excluir-todo-o-protocolo-e-envi%C3%A1-lo-novamente)
+* [Qual o significado das mensagens de inconsistência do web service?](Perguntas-Frequentes#qual-o-significado-das-mensagens-de-inconsist%C3%AAncia-do-web-service)
+* [Como enviar as credenciais de login e senha para o web service?](Perguntas-Frequentes#como-enviar-as-credenciais-de-login-e-senha-para-o-web-service)
+* [Como são as credencias de acesso do web service?](Perguntas-Frequentes#como-s%C3%A3o-as-credencias-de-acesso-do-web-service)
+* [O envio dos dados de quantitativo de medicamentos deve respeitar a menor unidade de fornecimento?](Perguntas-Frequentes#o-envio-dos-dados-de-quantitativo-de-medicamentos-deve-respeitar-a-menor-unidade-de-fornecimento)
+* [Em caso de envio de XML em que somente alguns registros apresentaram inconsistência, o web service irá gravar na base definitiva os registros que não apresentaram inconsistência ou irá rejeitar todos os registros do XML?](Perguntas-Frequentes#em-caso-de-envio-de-xml-em-que-somente-alguns-registros-apresentaram-inconsist%C3%AAncia-o-web-service-ir%C3%A1-gravar-na-base-definitiva-os-registros-que-n%C3%A3o-apresentaram-inconsist%C3%AAncia-ou-ir%C3%A1-rejeitar-todos-os-registros-do-xml)
+* [Trabalho em uma empresa de TI que desenvolveu o web service para vários municípios. Dessa forma, necessito ter uma credencial de acesso no SCPA para cada município que atendo?](Perguntas-Frequentes#trabalho-em-uma-empresa-de-ti-que-desenvolveu-o-web-service-para-v%C3%A1rios-munic%C3%ADpios-dessa-forma-necessito-ter-uma-credencial-de-acesso-no-scpa-para-cada-munic%C3%ADpio-que-atendo)
+* [O que fazer caso o prazo de 7 dias de correção das inconsistências tenha vencido e o estado ou município não realizou a adequação dos registros?](Perguntas-Frequentes#o-que-fazer-caso-o-prazo-de-7-dias-de-corre%C3%A7%C3%A3o-das-inconsist%C3%AAncias-tenha-vencido-e-o-estado-ou-munic%C3%ADpio-n%C3%A3o-realizou-a-adequa%C3%A7%C3%A3o-dos-registros)
+* [Onde estão disponibilizados os códigos de medicamentos, tipos de estabelecimento de saúde, entradas, saídas e programas de saúde do web service?](Perguntas-Frequentes#onde-est%C3%A3o-disponibilizados-os-c%C3%B3digos-de-medicamentos-tipos-de-estabelecimento-de-sa%C3%BAde-entradas-sa%C3%ADdas-e-programas-de-sa%C3%BAde-do-web-service)
+* [É possível identificar durante a consulta de processamento se os registros enviados possuem inconsistências ou não?](Perguntas-Frequentes#%C3%89-poss%C3%ADvel-identificar-durante-a-consulta-de-processamento-se-os-registros-enviados-possuem-inconsist%C3%AAncias-ou-n%C3%A3o)
+* [Necessito realizar uma retificação e/ou exclusão de registros já enviados. Onde posso localizar os códigos de registro de um XML já processado?](Perguntas-Frequentes#necessito-realizar-uma-retifica%C3%A7%C3%A3o-eou-exclus%C3%A3o-de-registros-j%C3%A1-enviados-onde-posso-localizar-os-c%C3%B3digos-de-registro-de-um-xml-j%C3%A1-processado)
 
 
 ## O que é o Web Service?
