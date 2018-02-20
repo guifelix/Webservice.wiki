@@ -56,7 +56,7 @@ Não. Porém, em contrapartida, o Ministério da Saúde fornece o Sistema Nacion
 
 ## Como é feita solicitação de acesso ao web service?
 
-Você pode consultar no tópico “Solicitação de perfil de acesso” do Roteiro de Uso do web service o passo-a-passo para a solicitação de acesso ao web service. Clique aqui para acessar o Roteiro de Uso.
+Você pode consultar no tópico “Solicitação de perfil de acesso” do Roteiro de Uso do web service o passo-a-passo para a solicitação de acesso ao web service. [Clique aqui para acessar o Roteiro de Uso](http://portalms.saude.gov.br/assistencia-farmaceutica/base-nacional-de-dados/sistemas/web-service/perguntas-frequentes).
 
 
 ## O Ministério da Saúde libera acesso ao web service para empresas privadas?
@@ -103,12 +103,12 @@ Estados e Distrito Federal: envio de dados do anexo III (Componente Especializad
 
 Município: envio de dados dos anexos I (Componente Básico da Assistência Farmacêutica), II (Componente Estratégico da Assistência Farmacêutica) e IV (Insumos) da RENAME;
 
-A transmissão dos dados de dispensação dos produtos constantes nos Anexos I, II e IV da RENAME é obrigatória somente para os Municípios habilitados no Eixo Estrutura do QUALIFAR-SUS.
+A transmissão dos dados de **dispensação** dos produtos constantes nos Anexos I, II e IV da RENAME é obrigatória **somente** para os Municípios habilitados no **Eixo Estrutura do QUALIFAR-SUS**.
 
 
 ## Caso perca o prazo para envio dos dados pelo web service, como posso reenviar retroativamente?
 
-Caso o estado ou município necessite utilizar o web service para a transmissão dos dados fora dos prazos estabelecidos, deverá acessar este link e preencher o formulário para formalizar o pedido. No formulário deverá constar o motivo, descrição do município, estado ou Distrito Federal e qual o período de data que deseja que o web service aceite o envio dos dados (será permitido no máximo 3 dias), bem como anexando um oficio formalizando o pleito.
+Caso o estado ou município necessite utilizar o web service para a transmissão dos dados fora dos prazos estabelecidos, deverá acessar este [link](http://portalms.saude.gov.br/assistencia-farmaceutica/base-nacional-de-dados/sistemas/web-service/perguntas-frequentes#) e preencher o formulário para formalizar o pedido. No formulário deverá constar o motivo, descrição do município, estado ou Distrito Federal e qual o período de data que deseja que o web service aceite o envio dos dados (será permitido no máximo 3 dias), bem como anexando um oficio formalizando o pleito.
 
 O Ministério da Saúde irá analisar os motivos e deliberará sobre a abertura de nova janela para transmissão ou não.
 
@@ -131,7 +131,7 @@ Assim que o desenvolvimento do SSD esteja finalizado, os municípios e estados q
 
 ## Como contratar uma empresa de TI para desenvolver o web service?
 
-Primeiramente, antes de contratar uma empresa de TI o gestor deverá verificar se a própria equipe de informática da sua secretaria de saúde possui meios de desenvolver o web service. Caso não seja possível, o Ministério da Saúde elaborou um documento com algumas instruções para que os gestores municipais e estaduais possam observar no momento da contratação de uma empresa de TI para desenvolver o web service. Clique aqui para acessar o site com o documento.
+Primeiramente, antes de contratar uma empresa de TI o gestor deverá verificar se a própria equipe de informática da sua secretaria de saúde possui meios de desenvolver o web service. Caso não seja possível, o Ministério da Saúde elaborou um documento com algumas instruções para que os gestores municipais e estaduais possam observar no momento da contratação de uma empresa de TI para desenvolver o web service. [Clique aqui para acessar o site com o documento](http://portalms.saude.gov.br/assistencia-farmaceutica/base-nacional-de-dados/sistemas/web-service/perguntas-frequentes#).
 
 
 ## Como devem ser enviados os dados de posição de estoque para a BNDASAF?
@@ -168,12 +168,12 @@ O web service aceita arquivos XML de no máximo 4 mb, não havendo restrição d
 
 ## Onde estão descritos os campos do web service?
 
-No site do Ministério da Saúde estão disponíveis para download os arquivos XSD e WSDL, bem como o Roteiro de Uso que contém o dicionário de dados do web service. Clique aqui para acessar o site.
+No site do Ministério da Saúde estão disponíveis para download os arquivos XSD e WSDL, bem como o Roteiro de Uso que contém o dicionário de dados do web service. [Clique aqui para acessar o site](http://portalms.saude.gov.br/assistencia-farmaceutica/base-nacional-de-dados/sistemas/web-service/perguntas-frequentes).
 
 
 ## O que fazer caso um município ou estado possua alguma apresentação de medicamento da RENAME que o Ministério da Saúde não possui um código de produto para o web service?
 
-Nesse caso, o estado ou município deverá acessar esse link e preencher o formulário com a descrição completa do medicamento e o número de registro na ANVISA.
+Nesse caso, o estado ou município deverá acessar esse [link](http://portalms.saude.gov.br/assistencia-farmaceutica/base-nacional-de-dados/sistemas/web-service/perguntas-frequentes#) e preencher o formulário com a descrição completa do medicamento e o número de registro na ANVISA.
 
 
 ## É possível excluir ou retificar somente um registro XML ou é necessário excluir todo o protocolo e enviá-lo novamente?
@@ -183,7 +183,7 @@ O web service permite que o usuário possa realizar a exclusão ou retificação
 
 ## Qual o significado das mensagens de inconsistência do web service?
 
-Ao realizar uma consulta de inconsistência, o web service irá retornar o registro que apresentou o erro, o respectivo campo, código de erro, mensagem de erro e valor inserido pelo usuário no campo que apresentou a inconsistência. Caso o usuário possua dificuldade em interpretar a mensagem de erro, o mesmo poderá consultar o Roteiro de Uso para verificar uma explicação mais detalhada sobre cada mensagem de erro que o web service retornar aos usuários. Clique aqui para acessar o site com o Roteiro de Uso.
+Ao realizar uma consulta de inconsistência, o web service irá retornar o registro que apresentou o erro, o respectivo campo, código de erro, mensagem de erro e valor inserido pelo usuário no campo que apresentou a inconsistência. Caso o usuário possua dificuldade em interpretar a mensagem de erro, o mesmo poderá consultar o Roteiro de Uso para verificar uma explicação mais detalhada sobre cada mensagem de erro que o web service retornar aos usuários. [Clique aqui para acessar o site com o Roteiro de Uso](http://portalms.saude.gov.br/assistencia-farmaceutica/base-nacional-de-dados/sistemas/web-service/perguntas-frequentes).
 
 
 ## Como enviar as credenciais de login e senha para o web service?
@@ -202,7 +202,7 @@ seguinte forma:
 
 ## O envio dos dados de quantitativo de medicamentos deve respeitar a menor unidade de fornecimento?
 
-Sim, exceto para alguns itens. Para saber quais são os medicamentos que se enquadram nas exceções basta acessar o Roteiro de Uso, no tópico “Regras de Envio”. Clique aqui para acessar o Roteiro de Uso.
+Sim, exceto para alguns itens. Para saber quais são os medicamentos que se enquadram nas exceções basta acessar o Roteiro de Uso, no tópico “Regras de Envio”. [Clique aqui para acessar o Roteiro de Uso](http://portalms.saude.gov.br/assistencia-farmaceutica/base-nacional-de-dados/sistemas/web-service/perguntas-frequentes).
 
 
 ## Em caso de envio de XML em que somente alguns registros apresentaram inconsistência, o web service irá gravar na base definitiva os registros que não apresentaram inconsistência ou irá rejeitar todos os registros do XML?
@@ -222,7 +222,7 @@ Nesses casos, o município ou estado deverá informar esses dados novamente para
 
 ## Onde estão disponibilizados os códigos de medicamentos, tipos de estabelecimento de saúde, entradas, saídas e programas de saúde do web service?
 
-No site do web service estão disponíveis para download todos esses códigos em .xls. Clique aqui para acessar o site.
+No site do web service estão disponíveis para download todos esses códigos em .xls. [Clique aqui para acessar o site](http://portalms.saude.gov.br/assistencia-farmaceutica/base-nacional-de-dados/sistemas/web-service/perguntas-frequentes).
 
 
 ## É possível identificar durante a consulta de processamento se os registros enviados possuem inconsistências ou não?
@@ -236,4 +236,4 @@ Para os métodos assíncronos, o usuário deverá consultar o resultado de proce
 Já para os métodos síncronos, o web service sempre irá retornar o código de registro ao processar o XML.
 
 
-Para mais informações, clique aqui e acesse o roteiro de uso do web service.
+**Para mais informações, [clique aqui](http://portalms.saude.gov.br/assistencia-farmaceutica/base-nacional-de-dados/sistemas/web-service/perguntas-frequentes#) e acesse o roteiro de uso do web service.**
